@@ -1,0 +1,60 @@
+---
+title: Set up Claude Code
+description: Install, authenticate, and start using Claude Code on your development machine.
+---
+
+# Set up Claude Code
+
+## System requirements
+
+- Operating Systems: macOS 13.0+, Ubuntu 20.04+/Debian 10+, or Windows 10+ (with WSL 1, WSL 2, or Git for Windows)
+- Hardware: 4 GB+ RAM
+- Network: Internet connection required (see [network configuration](/en/network-config#network-access-requirements))
+- Shell: Works best in Bash or Zsh
+- Location: [Anthropic supported countries](https://www.anthropic.com/supported-countries)
+
+### Additional dependencies
+
+- ripgrep: Usually included with Claude Code. If search fails, see [search troubleshooting](/en/troubleshooting#search-and-discovery-issues).
+- [Node.js 18+](https://nodejs.org/en/download): Required for [MCP (Model Context Protocol)](/en/mcp) usage or the [deprecated npm installation](https://code.claude.com/docs/en/setup#npm-installation-deprecated).
+
+## Installation
+
+-  Native Install (Recommended)
+-  Homebrew
+-  WinGet
+
+```bash
+curl -fsSL https://claude.ai/install.sh | bash
+```
+
+```powershell
+irm https://claude.ai/install.ps1 | iex
+```
+
+```bash
+brew install --cask claude-code
+```
+
+```powershell
+winget install Anthropic.ClaudeCode
+```
+
+To verify installation:
+```bash
+cd your-awesome-project
+claude
+```
+
+If you encounter issues, see the [troubleshooting guide](/en/troubleshooting).
+
+## Authentication
+
+Run `claude` to start the authentication flow.
+
+## NPM installation (deprecated)
+
+To install via npm (requires Node.js 18+):
+```bash
+npm install -g @anthropic-ai/claude-code
+```
